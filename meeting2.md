@@ -1,0 +1,1 @@
+In the second meeting, we shared each other's current progress, and the students in charge of the back-end code part also mentioned the problems they were facing, then we discussed some solutions to the problems, and finally we made arrangements for the next phase of work.
