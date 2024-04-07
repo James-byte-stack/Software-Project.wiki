@@ -1,0 +1,1 @@
+In the first meeting we determined the general division of labor in our group and the general functionality of the software and the technical choices involved.
