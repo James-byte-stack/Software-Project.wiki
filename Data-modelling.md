@@ -1,0 +1,1 @@
+Data modeling  is the process of creating a  for an [information system] by applying certain formal techniques. It may be applied as part of broader [Model-driven engineering](https://en.wikipedia.org/wiki/Model-driven_engineering) (MDE) concept.
